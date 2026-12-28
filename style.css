@@ -18,3 +18,26 @@
 #contact{align-items:start}
 @media(max-width:1020px){.hero{grid-template-columns:46% 51%;gap:3%}#example{padding:14px}h1{font-size:5.85vw}.steps{gap:12px;justify-content:flex-start}}
 @media(max-width:760px){.hero{grid-template-columns:100%;gap:34px;padding-bottom:48px}h1{font-size:min(12.2vw,70px)}.steps{column-gap:14px;row-gap:3px}.hero .sheet p{font-size:16px}.hero .label{letter-spacing:.095em}.sheethead strong{font-size:24px}.hero .actions{gap:14px}.hero .actions a{font-size:14px}}
+.skip{position:absolute;left:-100vw;background:white;padding:12px}.skip:focus{left:1rem;z-index:3}
+h1{max-width:12ch}h1 em{font-style:italic}
+.sheet #fix{font:italic clamp(21px,1.8vw,27px)/1.33 Georgia,serif;color:var(--ink)}
+.sheet{min-height:385px}
+#services h2{max-width:24ch;text-wrap:balance}
+.cols{grid-template-columns:repeat(3,1fr);gap:4%}
+.cols h3{font-size:clamp(26px,2.3vw,36px)}
+.cols article:last-child{border-color:var(--ink)}
+.implement{margin-top:44px;padding-top:30px;border-top:1px solid var(--line);display:flex;align-items:center;gap:4%}
+.implement strong{max-width:18ch;font:26px/1.2 Georgia,serif}
+.implement p{max-width:60ch;flex:1}
+#project .outcome{border-left:3px solid #de958b;padding-left:20px}
+.outcome strong{display:block;color:var(--ink)}
+#about{background:#fcf6f5;border:0}.byline{margin-top:10px;font-weight:700;color:var(--red)}
+@media(max-width:960px){.cols,.implement{display:grid;grid-template-columns:1fr;gap:26px}.implement{justify-items:start;gap:16px}.implement strong,.cols p{max-width:62ch}.cols details{margin:15px 0}.cols h3{font-size:31px}.bar,nav{gap:13px}}
+@media(max-width:760px){header .bar{flex-wrap:wrap;padding:14px 0}nav{display:flex;order:3;width:100%;justify-content:space-between;font-size:14px}h1{font-size:min(13vw,72px)}.sheet{min-height:0}.sheet .steps button{min-height:44px}.hero .actions{gap:18px}.actions .btn{padding:12px 14px}#contact .link{margin-top:12px}.bar .btn{padding:10px 12px}.label{font-size:12px}#contact select{font-size:16px}}
+@media(max-width:380px){.brand{width:124px}.bar .btn{font-size:13px}.hero .actions{gap:12px}.hero .actions a{font-size:13px}.steps button{font-size:13px}.sheethead strong{font-size:22px}}
+#project .link{margin-top:24px}#project h2{text-wrap:balance}
+figure{margin:0;min-width:0}
+figure a{display:block;padding:clamp(12px,2vw,28px);background:#f8eee9}
+figure img{width:100%;display:block;height:auto;box-shadow:0 6px 18px #4f173a12}
+figcaption{text-align:center;font-size:clamp(13px,1.1vw,16px);font-weight:700;margin:14px 0 0}
+figcaption span{color:var(--red);padding:0 .3em}
